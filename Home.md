@@ -8,4 +8,5 @@
 The launcher.exe will detect the Battlefield 2 Server installation automatically, if not just copy the files from the release zip into the installation folder.
 
 You can start Visual Studio Code using the launch-vscode.bat. If you do it manually please make sure to open the "python" folder though. After launching vscode, you then need to select the python debugger and use "remote" debugging - connect to the port shown in the debugger window.
+
 <img width="515" height="236" alt="image" src="https://github.com/user-attachments/assets/7771feb5-c924-4cd0-a262-541a9a948250" />
